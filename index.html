@@ -112,7 +112,10 @@ h2{font-family:var(--serif);font-weight:800;font-size:26px;letter-spacing:-.015e
 .shots.two{grid-template-columns:1fr 1fr}
 .shots a.zoom{position:relative;height:190px;background:#0d1117}
 .shots a.zoom img{position:absolute;width:178%;max-width:none;height:auto;left:-39%;top:-4%}
-@media (max-width:860px){.shots,.shots.two{grid-template-columns:1fr}.shots img{height:auto}.shots a.zoom{height:auto;aspect-ratio:16/8}}
+.shots.tall img{height:300px}
+.shots a.fit{background:#fff}
+.shots a.fit img{object-fit:contain;object-position:center}
+@media (max-width:860px){.shots,.shots.two{grid-template-columns:1fr}.shots img,.shots.tall img{height:auto}.shots a.zoom{height:auto;aspect-ratio:16/8}.shots a.fit img{max-width:300px;margin:0 auto}}
 /* agent flow */
 .legend.flowkey{margin:-20px 0 32px}
 .legend .k{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:6px;vertical-align:0;border:1.5px solid}
@@ -262,9 +265,9 @@ footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--ink-2);f
 <ul class="metrics"><li><span class="big">131</span><span class="lab">테스트 통과. 전환 전에는 25개 중 16개가 실패했습니다</span></li><li><span class="big">0.880</span><span class="lab">검색 적중률(Hit@5). 구조를 바꾼 뒤에도 그대로입니다</span></li><li><span class="big">+5ms</span><span class="lab">LLM 없는 경로의 평균 응답 시간 증가(88.9 → 95.3ms)</span></li></ul>
 </div>
 </div>
-<div class="shots two">
-<figure><a href="bank-agent-flow.jpg"><img src="bank-agent-flow.jpg" alt="다온뱅크 관리자 콘솔의 에이전트 실행 흐름. pre_guard, router, faq_agent, finalize가 진하게 표시되고 아래에 단계별 모델, 토큰 1,660/395, 처리 시간이 나온다" loading="lazy"></a>
-<figcaption>실행 기록. 요청 한 건이 지나간 노드와 단계별 모델·토큰을 봅니다. 실제 Groq 키로 찍었습니다.</figcaption></figure>
+<div class="shots two tall">
+<figure><a class="fit" href="bank-agent-flow.jpg"><img src="bank-agent-flow.jpg" alt="다온뱅크 관리자 콘솔의 에이전트 실행 흐름 그래프. 지나간 노드 pre_guard, router, faq_agent, finalize가 진하게 표시된다" loading="lazy"></a>
+<figcaption>실행 기록. 요청 한 건이 지나간 노드를 진하게 표시하고, 아래에서 단계별 모델·토큰을 펼쳐 봅니다. 실제 Groq 키로 찍었습니다.</figcaption></figure>
 <figure><a href="https://github.com/PARK1217/bank-portfolio/blob/main/docs/screenshots/loan-decision.png"><img src="https://raw.githubusercontent.com/PARK1217/bank-portfolio/main/docs/screenshots/loan-decision.png" alt="관리자 콘솔 심사 이력 화면. 0.880은 자동 승인, 0.710과 0.580은 검토, 0.150은 자동 반려로 분류되어 있다" loading="lazy"></a>
 <figcaption>심사 이력. 점수 구간에 따라 자동 승인, 검토, 자동 반려로 갈립니다.</figcaption></figure>
 </div>
