@@ -240,7 +240,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--ink-2);f
 </div>
 <section id="projects" aria-labelledby="h-projects">
 <h2 id="h-projects">프로젝트</h2>
-<p class="lede">일곱 프로젝트 모두 설계부터 배포까지 혼자 진행했습니다. AI가 들어간 곳은 안내 에이전트가 요청을 받아 기능 에이전트에게 나눠 맡기는 구조입니다. 돈, 주문, 알림처럼 되돌리기 어려운 일은 에이전트 도구에서 빼 두었고 사람이 승인하거나 정해진 코드가 처리합니다.</p>
+<p class="lede">여덟 프로젝트 모두 설계부터 배포까지 혼자 진행했습니다. AI가 들어간 곳은 안내 에이전트가 요청을 받아 기능 에이전트에게 나눠 맡기는 구조입니다. 돈, 주문, 알림처럼 되돌리기 어려운 일은 에이전트 도구에서 빼 두었고 사람이 승인하거나 정해진 코드가 처리합니다.</p>
 <div class="legend" aria-hidden="true">
 <span><i style="background:var(--sure)"></i>설계로 해결한 것</span>
 <span><i style="background:var(--maybe)"></i>현재 개선하고 있는 것</span>
@@ -353,6 +353,27 @@ footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--ink-2);f
 <p class="next"><b>더 고민하는 것</b>2027년 1월 첫 실제 채점에서 방향 예측이 맞는지 보고 예측 방식을 다시 정합니다.</p>
 <figure class="shot"><a href="latent-home.jpg"><img src="latent-home.jpg" alt="Latent 첫 화면. 이번 주 흐름과 앞으로의 방향을 이번 주, 3~6개월, 1년으로 나눠 보여 준다" loading="lazy"></a>
 <figcaption>첫 화면. 이번 주 흐름을 기간별 방향으로 보여 줍니다. 실행 기록 화면은 관리자 전용이라 첫 화면을 실었습니다.</figcaption></figure>
+</div>
+</div>
+</article>
+<article class="proj">
+<div>
+<h3>budgetBook · AI 가계 코치</h3>
+<p class="one">뱅크샐러드 내보내기 파일 하나를 올리면 지출 흐름을 읽어 새는 돈을 지키고 늘어난 소비를 아끼며 자산을 늘리는 방법을 숫자로 코칭하는 개인 재무 웹앱</p>
+<p class="stack">Python, FastAPI, Next.js, PostgreSQL(pgvector), LangGraph, LiteLLM, Claude·OpenAI, sentence-transformers, Docker, Caddy, Cloudflare Tunnel</p>
+<div class="links"><a class="btn" href="https://budget.chozip.com/demo">라이브 데모</a><span class="btn off">저장소 비공개</span></div>
+<p class="hint">가입 없이 가상 인물 '김데모'의 12개월치 합성 데이터로 둘러볼 수 있고 매일 새벽 4시에 처음 상태로 돌아갑니다.</p>
+</div>
+<ul class="notes">
+<li class="sure"><b>숫자는 도구가 계산하고 LLM은 문장만</b><span>LLM은 도구를 고르고 문장만 쓰며 금액과 합계, 상환과 갈아타기 계산은 모두 도구가 맡습니다. 숫자 검증 노드는 답 속 금액을 도구 결과와 대조해 도구에 없던 숫자가 나오면 한 번 다시 쓰게 합니다.</span></li>
+<li class="sure"><b>모르는 조건은 앱이 묻기</b><span>상환 방식, 고정 금리인지 변동 금리인지, 출생연월처럼 데이터만으로 확정할 수 없는 조건은 확인 카드로 직접 물은 뒤 받은 답을 계산에 반영합니다.</span></li>
+</ul>
+<div class="flow">
+<figure class="graph"><svg viewBox="0 0 440 626" role="img" aria-label="budgetBook 코치 구성도. 질문을 받은 코치 에이전트가 도구 11종(월 개요, 분류별 지출, 가맹점 추이, 거래 조회, 의미 검색, 대출·중도상환 계산, 갈아타기, 금리, 예적금, 자산 요약) 중 필요한 것을 부르고, 숫자 검증 노드가 답 속 금액을 도구 결과와 대조한 뒤 답한다. 데이터로 모르는 조건은 확인 카드로 사람에게 묻고 계산에 반영한다." xmlns="http://www.w3.org/2000/svg"><defs><marker id="ah-budget" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ahp"/></marker></defs><g class="n io"><rect x="135.0" y="0" width="170.0" height="42" rx="21"/><text x="220.0" y="27.0" text-anchor="middle">질문 · 코치 탭</text></g><line class="ar" x1="220.0" y1="44" x2="220.0" y2="68" marker-end="url(#ah-budget)"/><g class="n ai"><rect x="92.3" y="72" width="255.3" height="42" rx="10"/><text x="220.0" y="99.0" text-anchor="middle">코치 에이전트 · 도구 고르기</text></g><line class="ar" x1="220.0" y1="116" x2="220.0" y2="140" marker-end="url(#ah-budget)"/><rect class="panel" x="0.5" y="144" width="439" height="188" rx="12"/><text class="ptitle" x="14" y="168">도구 11종 · 계산은 코드가</text><g class="n code"><rect x="14.0" y="178" width="201.0" height="40" rx="8"/><text x="114.5" y="204.0" text-anchor="middle">월 개요·분류별 지출</text></g><g class="n code"><rect x="225.0" y="178" width="201.0" height="40" rx="8"/><text x="325.5" y="204.0" text-anchor="middle">가맹점 추이·거래 조회</text></g><g class="n code"><rect x="14.0" y="228" width="201.0" height="40" rx="8"/><text x="114.5" y="254.0" text-anchor="middle">거래 의미 검색</text></g><g class="n code"><rect x="225.0" y="228" width="201.0" height="40" rx="8"/><text x="325.5" y="254.0" text-anchor="middle">대출·중도상환 계산</text></g><g class="n code"><rect x="14.0" y="278" width="201.0" height="40" rx="8"/><text x="114.5" y="304.0" text-anchor="middle">갈아타기·금리 현황</text></g><g class="n code"><rect x="225.0" y="278" width="201.0" height="40" rx="8"/><text x="325.5" y="304.0" text-anchor="middle">예적금·자산 요약</text></g><line class="ar" x1="220.0" y1="334" x2="220.0" y2="358" marker-end="url(#ah-budget)"/><g class="n code"><rect x="89.8" y="362" width="260.4" height="42" rx="10"/><text x="220.0" y="389.0" text-anchor="middle">숫자 검증 · 도구 결과와 대조</text></g><line class="ar" x1="220.0" y1="406" x2="220.0" y2="430" marker-end="url(#ah-budget)"/><g class="n io"><rect x="135.0" y="434" width="170.0" height="42" rx="21"/><text x="220.0" y="461.0" text-anchor="middle">답 · 2~5문장</text></g><line class="sep" x1="0" y1="492" x2="440" y2="492"/><text class="cap" x="220.0" y="518" text-anchor="middle">데이터로 모르는 조건</text><rect class="panel" x="0.5" y="536" width="439" height="88" rx="12"/><text class="ptitle" x="14" y="560">확인 카드</text><g class="n hu"><rect x="14.0" y="570" width="201.0" height="40" rx="8"/><text x="114.5" y="596.0" text-anchor="middle">1 조건 답하기 · 사람</text></g><g class="n code"><rect x="225.0" y="570" width="201.0" height="40" rx="8"/><text x="325.5" y="596.0" text-anchor="middle">2 계산에 반영 · 코드</text></g></svg><figcaption>코치 에이전트는 도구를 최대 네 번까지 부르고 숫자가 맞지 않으면 한 번 더 고쳐 씁니다.</figcaption></figure>
+<div class="side">
+<div class="split"><div class="ai"><b>에이전트가 하는 일</b><p>질문에 맞는 도구를 골라 부르고 그 도구가 낸 숫자로 2~5문장짜리 답을 씁니다. AI 연간 진단 리포트의 서술도 맡습니다.</p></div><div class="hu"><b>사람이 승인하거나 정해진 코드가 하는 일</b><p>지출을 분류하고 소비와 자산 형성을 구분하는 일, 대출 원리금을 분리하는 일, 상환과 갈아타기 계산은 코드가 합니다. 데이터만으로는 알 수 없는 조건은 사람이 확인 카드로 답하며 가계 격리와 인증, 업로드 원본 즉시 삭제도 코드가 지킵니다.</p></div></div>
+<figure class="shot"><a href="budget-coach.jpg"><img src="budget-coach.jpg" alt="budgetBook 코치 화면. 최근 3개월 배달 지출과 대출 상환 효과를 묻자 데모 데이터의 월별 배달 지출과 근거 거래 3건을 함께 보여 준다" loading="lazy"></a>
+<figcaption>코치 화면. 데모 합성 데이터로 질문하면 근거 거래를 함께 보여 줍니다.</figcaption></figure>
 </div>
 </div>
 </article>
