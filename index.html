@@ -112,7 +112,7 @@ h2{font-family:var(--serif);font-weight:800;font-size:26px;letter-spacing:-.015e
 .shots.two{grid-template-columns:1fr 1fr}
 .shots a.zoom{position:relative;height:190px;background:#0d1117}
 .shots a.zoom img{position:absolute;width:178%;max-width:none;height:auto;left:-39%;top:-4%}
-.shots.tall img{height:300px}
+.shots.tall img{height:380px}
 .shots a.fit{background:#fff}
 .shots a.fit.dark{background:#0d1117}
 .shots a.fit img{object-fit:contain;object-position:center}
@@ -272,8 +272,8 @@ footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--ink-2);f
 </div>
 </div>
 <div class="shots two tall">
-<figure><a class="fit" href="bank-agent-flow.jpg"><img src="bank-agent-flow.jpg" alt="다온뱅크 관리자 콘솔의 에이전트 실행 흐름 그래프. 지나간 노드 pre_guard, router, faq_agent, finalize가 진하게 표시된다" loading="lazy"></a>
-<figcaption>실행 기록. 요청 한 건이 지나간 노드를 진하게 표시하고, 아래에서 단계별 모델·토큰을 펼쳐 봅니다. 실제 Groq 키로 찍었습니다.</figcaption></figure>
+<figure><a class="fit" href="bank-agent-flow.jpg"><img src="bank-agent-flow.jpg" alt="다온뱅크 실행 흐름 구성도. 요청이 앞단 가드, 안내 에이전트, 약관·FAQ 상담, 마무리·실행 기록을 지나 응답으로 가는 길이 진하게 표시되고, 되묻기·상품 추천·사기·사고 신고·LLM 분류는 흐리게 표시된다" loading="lazy"></a>
+<figcaption>실행 흐름. 관리자 화면의 실행 흐름 그래프를 같은 LangGraph 구성으로 다시 그렸습니다. 진한 길은 약관 질문 한 건이 실제로 지나간 경로(실제 Groq 키로 남긴 기록)입니다.</figcaption></figure>
 <figure><a href="https://github.com/PARK1217/bank-portfolio/blob/main/docs/screenshots/loan-decision.png"><img src="https://raw.githubusercontent.com/PARK1217/bank-portfolio/main/docs/screenshots/loan-decision.png" alt="관리자 콘솔 심사 이력 화면. 0.880은 자동 승인, 0.710과 0.580은 검토, 0.150은 자동 반려로 분류되어 있다" loading="lazy"></a>
 <figcaption>심사 이력. 점수 구간에 따라 자동 승인, 검토, 자동 반려로 갈립니다.</figcaption></figure>
 </div>
