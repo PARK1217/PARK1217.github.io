@@ -79,6 +79,22 @@ a:focus-visible{outline:2px solid var(--sure);outline-offset:3px;border-radius:2
 .chat .opts{display:flex;flex-wrap:wrap;gap:6px}
 .chat .opts span{font-size:12.5px;border:1px solid #4CC2A8;color:#4CC2A8;border-radius:999px;padding:1px 9px}
 .proof figcaption{font-size:13.5px;color:var(--ink-2);margin-top:10px;line-height:1.6}
+.svc{margin:0}
+.svc-box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px 12px}
+.svc-head{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.svc-head span{font-size:14px;color:var(--ink-2)}
+.svc-head b{font-family:var(--serif);font-weight:800;font-size:26px;line-height:1}
+.svc-group{margin-top:6px}
+.svc-group ul{list-style:none;margin:0;padding:0}
+.svc-group a{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:10px;padding:7px 0;text-decoration:none;border-top:1px dashed var(--line)}
+.svc-group li:first-child a{border-top:none}
+.sv-n{font-weight:600;font-size:14.5px;white-space:nowrap}
+.sv-d{font-size:13px;color:var(--ink-2);min-width:0}
+.sv-go{font-size:12px;color:var(--ink-2)}
+.svc-group a:hover .sv-n{text-decoration:underline}
+.svc-group a:hover .sv-go{color:var(--sure)}
+.svc figcaption{font-size:13.5px;color:var(--ink-2);margin-top:10px;line-height:1.6}
+@media (max-width:520px){.svc-group a{grid-template-columns:1fr auto;grid-template-areas:'n go' 'd d';gap:2px 8px}.sv-n{grid-area:n}.sv-go{grid-area:go;justify-self:end}.sv-d{grid-area:d}}
 /* sections */
 section{padding:64px 0;border-top:1px solid var(--line)}
 h2{font-family:var(--serif);font-weight:800;font-size:26px;letter-spacing:-.015em;margin:0 0 8px}
@@ -224,18 +240,15 @@ footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--ink-2);f
 <div class="hero">
 <div>
 <h1>필요한 걸 직접 만들어 쓰는 데서 시작해 지금은 서비스 여덟 개를 운영하고 있습니다.</h1>
-<p class="who">고양이 수유 기록, 가계부, 주식 비서, 빌라 경매처럼 제 생활에 필요한 것부터 만들었습니다. 금융·헬스케어 SI에서 3년 3개월 동안 백엔드를 했고 그때 익힌 대로 서버에 올려 직접 씁니다.</p>
+<p class="who">고양이 수유 기록, 가계부, 주식 비서, 에이전트 레시피처럼 제 생활에 필요한 것부터 만들었습니다. 금융·헬스케어 SI에서 3년 3개월 동안 백엔드를 했고 그때 익힌 대로 서버에 올려 직접 씁니다.</p>
 <p>쓰다 보니 무료 모델 한도에 막히기도 하고 외부 주소가 사라져 챗봇이 멈추거나 일주일 동안 AI 답이 나가지 않은 일도 있었습니다. 무엇이 문제였고 어떻게 고쳤는지는 아래 프로젝트 카드에 그대로 적었습니다.</p>
 </div>
-<figure class="proof">
-<div class="chat" role="img" aria-label="stock-bot 분석 챗봇의 실제 응답 두 개">
-<div class="chat-top"><span>분석 챗봇</span><span class="tag">실제 데모 응답</span></div>
-<p class="me">삼성 주가 어때?</p>
-<div class="bot"><p>어떤 종목을 말씀하시는지 확인하고 싶어요.</p><p class="opts"><span>삼성전자</span><span>삼성물산</span><span>삼성생명</span><span>삼성화재</span><span>삼성전기</span></p><p class="dim">정확한 종목명이나 6자리 코드로 알려주시면 바로 분석해드릴게요.</p></div>
-<p class="me">비트코인 전망은?</p>
-<div class="bot"><p>현재 제공된 데이터에는 비트코인에 대한 가격 흐름·예측·뉴스 정보가 없습니다.</p><p class="dim">따라서 구체적인 상승·하락 확률이나 목표가를 제시하기 어렵습니다.</p></div>
+<figure class="svc">
+<div class="svc-box">
+<div class="svc-head"><span>운영 중인 서비스</span><b>8</b></div>
+<div class="svc-group"><ul><li><a href="https://cat.chozip.com/demo"><span class="sv-n">고양이 수유 리포트</span><span class="sv-d">수유·체중 기록과 위험 신호 알림</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://budget.chozip.com/demo"><span class="sv-n">budgetBook</span><span class="sv-d">지출을 분석해 아낄 곳을 알려주는 가계 코치</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://stock.chozip.com/demo"><span class="sv-n">stock-bot</span><span class="sv-d">증권사 세 계좌 통합 조회와 매매 직접 승인</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://prompt.chozip.com"><span class="sv-n">에이전트 레시피</span><span class="sv-d">에이전트 서비스를 만들 프롬프트 빌더</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://latent.chozip.com"><span class="sv-n">Latent</span><span class="sv-d">AI 소식을 일과 공부에 맞춰 정리하는 브리핑</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://auction.chozip.com"><span class="sv-n">빌라 경매 모의입찰</span><span class="sv-d">경매 물건을 모아 수익을 계산하고 모의입찰 기록</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://daon.chozip.com"><span class="sv-n">다온뱅크</span><span class="sv-d">이체·대출·상담 챗봇을 갖춘 은행 서비스</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://interface-hub.chozip.com/"><span class="sv-n">Interface Hub</span><span class="sv-d">외부 인터페이스 관제와 장애 원인 분석</span><span class="sv-go" aria-hidden="true">↗</span></a></li></ul></div>
 </div>
-<figcaption>stock-bot 데모에서 나온 응답을 그대로 옮겼습니다. 대상이 여럿이면 되묻고, 근거가 없으면 없다고 말합니다. <a href="stockbot-chat.jpg">캡처 원본</a></figcaption>
+<figcaption>누르면 공개 데모나 서비스로 이동합니다.</figcaption>
 </figure>
 </div>
 <section id="projects" aria-labelledby="h-projects">
