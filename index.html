@@ -179,6 +179,7 @@ h2{font-family:var(--serif);font-weight:800;font-size:26px;letter-spacing:-.015e
 .btn.off:hover{border-color:var(--line)}
 /* small projects */
 .minis{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:36px 0 0;border-top:1px solid var(--line)}
+.minis>.mini:last-child:nth-child(odd){grid-column:1/-1}
 .mini{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px 22px 20px;display:flex;flex-direction:column;gap:14px;min-width:0}
 .mini h3{font-family:var(--serif);font-weight:800;font-size:20px;margin:0;letter-spacing:-.01em}
 .mini .one{color:var(--ink-2);font-size:15px;margin:0}
@@ -239,21 +240,21 @@ footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--ink-2);f
 <main>
 <div class="hero">
 <div>
-<h1>필요한 걸 직접 만들어 쓰는 데서 시작해 지금은 서비스 여덟 개를 운영하고 있습니다.</h1>
+<h1>필요한 걸 직접 만들어 쓰는 데서 시작해 지금은 서비스 아홉 개를 운영하고 있습니다.</h1>
 <p class="who">고양이 수유 기록, 가계부, 주식 비서, 에이전트 레시피처럼 제 생활에 필요한 것부터 만들었습니다. 금융·헬스케어 SI에서 3년 3개월 동안 백엔드를 했고 그때 익힌 대로 서버에 올려 직접 씁니다.</p>
 <p>쓰다 보니 무료 모델 한도에 막히기도 하고 외부 주소가 사라져 챗봇이 멈추거나 일주일 동안 AI 답이 나가지 않은 일도 있었습니다. 무엇이 문제였고 어떻게 고쳤는지는 아래 프로젝트 카드에 그대로 적었습니다.</p>
 </div>
 <figure class="svc">
 <div class="svc-box">
-<div class="svc-head"><span>운영 중인 서비스</span><b>8</b></div>
-<div class="svc-group"><ul><li><a href="https://cat.chozip.com/demo"><span class="sv-n">고양이 수유 리포트</span><span class="sv-d">수유·체중 기록과 위험 신호 알림</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://budget.chozip.com/demo"><span class="sv-n">budgetBook</span><span class="sv-d">지출을 분석해 아낄 곳을 알려주는 가계 코치</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://stock.chozip.com/demo"><span class="sv-n">stock-bot</span><span class="sv-d">증권사 세 계좌 통합 조회와 매매 직접 승인</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://prompt.chozip.com/demo"><span class="sv-n">에이전트 레시피</span><span class="sv-d">에이전트 서비스를 만들 프롬프트 빌더</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://latent.chozip.com/demo"><span class="sv-n">Latent</span><span class="sv-d">AI 소식을 일과 공부에 맞춰 정리하는 브리핑</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://auction.chozip.com/demo"><span class="sv-n">빌라 경매 모의입찰</span><span class="sv-d">경매 물건을 모아 수익을 계산하고 모의입찰 기록</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://daon.chozip.com"><span class="sv-n">다온뱅크</span><span class="sv-d">이체·대출·상담 챗봇을 갖춘 은행 서비스</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://interface-hub.chozip.com/"><span class="sv-n">Interface Hub</span><span class="sv-d">외부 인터페이스 관제와 장애 원인 분석</span><span class="sv-go" aria-hidden="true">↗</span></a></li></ul></div>
+<div class="svc-head"><span>운영 중인 서비스</span><b>9</b></div>
+<div class="svc-group"><ul><li><a href="https://cat.chozip.com/demo"><span class="sv-n">고양이 수유 리포트</span><span class="sv-d">수유·체중 기록과 위험 신호 알림</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://budget.chozip.com/demo"><span class="sv-n">budgetBook</span><span class="sv-d">지출을 분석해 아낄 곳을 알려주는 가계 코치</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://stock.chozip.com/demo"><span class="sv-n">stock-bot</span><span class="sv-d">증권사 세 계좌 통합 조회와 매매 직접 승인</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://prompt.chozip.com/demo"><span class="sv-n">에이전트 레시피</span><span class="sv-d">에이전트 서비스를 만들 프롬프트 빌더</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://latent.chozip.com/demo"><span class="sv-n">Latent</span><span class="sv-d">AI 소식을 일과 공부에 맞춰 정리하는 브리핑</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://auction.chozip.com/demo"><span class="sv-n">빌라 경매 모의입찰</span><span class="sv-d">경매 물건을 모아 수익을 계산하고 모의입찰 기록</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://daon.chozip.com"><span class="sv-n">다온뱅크</span><span class="sv-d">이체·대출·상담 챗봇을 갖춘 은행 서비스</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://interface-hub.chozip.com/"><span class="sv-n">Interface Hub</span><span class="sv-d">외부 인터페이스 관제와 장애 원인 분석</span><span class="sv-go" aria-hidden="true">↗</span></a></li><li><a href="https://easycook.chozip.com/"><span class="sv-n">냉장고 재료 레시피 도우미</span><span class="sv-d">남은 재료로 쉬운 한 끼 레시피 추천</span><span class="sv-go" aria-hidden="true">↗</span></a></li></ul></div>
 </div>
 <figcaption>누르면 공개 데모로 이동합니다.</figcaption>
 </figure>
 </div>
 <section id="projects" aria-labelledby="h-projects">
 <h2 id="h-projects">프로젝트</h2>
-<p class="lede">여덟 프로젝트 모두 설계부터 배포까지 혼자 진행했습니다. 에이전트가 들어간 다섯 곳은 안내 에이전트가 요청을 받아 기능 에이전트에게 나눠 맡기는 구조이고, budgetBook은 코치 에이전트 하나가 도구를 고르며, 빌라 경매와 에이전트 레시피는 에이전트 없이 AI를 한 번씩만 부릅니다. 돈, 주문, 알림처럼 되돌리기 어려운 일은 에이전트 도구에서 빼 두었고 사람이 승인하거나 정해진 코드가 처리합니다.</p>
+<p class="lede">아홉 프로젝트 모두 설계부터 배포까지 혼자 진행했습니다. 에이전트가 들어간 여섯 곳은 안내 에이전트가 요청을 받아 기능 에이전트에게 나눠 맡기는 구조이고, budgetBook은 코치 에이전트 하나가 도구를 고르며, 빌라 경매와 에이전트 레시피는 에이전트 없이 AI를 한 번씩만 부릅니다. 돈, 주문, 알림처럼 되돌리기 어려운 일은 에이전트 도구에서 빼 두었고 사람이 승인하거나 정해진 코드가 처리합니다.</p>
 <div class="legend" aria-hidden="true">
 <span><i style="background:var(--sure)"></i>설계로 해결한 것</span>
 <span><i style="background:var(--maybe)"></i>현재 개선하고 있는 것</span>
@@ -436,6 +437,16 @@ footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--ink-2);f
 <figcaption>만들기 화면. 단계를 고르면 오른쪽에 프롬프트가 쌓입니다.</figcaption></figure>
 <div class="links"><a class="btn" href="https://prompt.chozip.com/demo">라이브 데모</a><a class="btn" href="https://prompt.chozip.com">라이브 서비스</a><span class="btn off">저장소 비공개</span></div>
 <p class="hint">회원가입 뒤 쓸 수 있습니다.</p>
+</article>
+<article class="mini">
+<h3>냉장고 재료 레시피 도우미</h3>
+<p class="one">집에 남은 재료로 한 끼를 해 먹고 싶은 1인 가구와 요리 초보를 위한 웹앱입니다. 재료를 적거나 냉장고 사진을 올리면 따라 하기 쉬운 요리를 골라 출처를 붙인 레시피로 보여 줍니다.</p>
+<p class="stack">FastAPI, LangGraph, PostgreSQL(pgvector), JavaScript, OpenAI, Claude, Docker, Jenkins</p>
+<ul class="chips" aria-label="흐름"><li class="hu">재료·사진</li><li class="to" aria-hidden="true">→</li><li class="ai">요리 고르기</li><li class="to" aria-hidden="true">→</li><li class="ai">레시피 쓰기</li><li class="to" aria-hidden="true">→</li><li class="ai">근거 검토</li><li class="to" aria-hidden="true">→</li><li class="hu">해 먹었어요</li></ul>
+<div class="split"><div class="ai"><b>AI가 하는 일</b><p>안내 에이전트가 요청을 레시피와 질문으로 나눕니다. 요리 고르기·레시피 풀이·검토 에이전트는 모아 둔 자료에서만 근거를 찾아 출처를 붙입니다. 근거가 없으면 지어내지 않고 찾지 못했다고 답합니다.</p></div><div class="hu"><b>정해진 코드와 사람이 하는 일</b><p>유통기한 계산, 보관 기간 채우기, 다 쓴 재료 빼기는 코드가 합니다. 사진에서 헷갈리는 재료는 사람에게 묻고, 사람이 고친 이름은 그 집의 다음 사진부터 바로 반영합니다.</p></div></div>
+<ul class="metrics"><li><div class="num-col"><span class="big">31초 → 0.1초</span><span class="what">같은 요리의 레시피를 다시 열 때</span></div><dl class="story"><dt>원래</dt><dd>누가 요리를 고를 때마다 레시피를 새로 쓰고 검토까지 끝나야 화면에 나왔고, 그때까지 31초가 걸렸습니다.</dd><dt>바꾼 것</dt><dd>검토를 통과한 레시피를 창고에 쌓아 두고, 같은 요리는 AI를 부르지 않고 꺼내게 했습니다. 처음 쓰는 레시피도 초안을 먼저 보여 줍니다.</dd><dt>결과</dt><dd>같은 요리는 0.1초에 나오고 AI 호출은 0번입니다.</dd></dl></li></ul>
+<div class="links"><a class="btn" href="https://easycook.chozip.com">라이브 서비스</a><span class="btn off">저장소 비공개</span></div>
+<p class="hint">로그인 없이 쓸 수 있고, 냉장고 기록은 브라우저마다 따로 저장됩니다.</p>
 </article>
 </div>
 </section>
